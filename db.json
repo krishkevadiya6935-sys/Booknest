@@ -1,0 +1,133 @@
+{
+  "users": [
+    {
+      "id": 1,
+      "name": "Admin User",
+      "email": "admin@booknest.com",
+      "password": "krish123",
+      "role": "admin",
+      "isBlocked": false,
+      "createdAt": "2026-11-01T09:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "name": "Lina Librarian",
+      "email": "librarian@booknest.com",
+      "password": "lib123",
+      "role": "librarian",
+      "isBlocked": false,
+      "createdAt": "2026-11-01T09:05:00.000Z"
+    },
+    {
+      "name": "Krish Kevadiya",
+      "email": "krishkevadiya6935@gmail.com",
+      "password": "123456",
+      "role": "member",
+      "isBlocked": false,
+      "createdAt": "2026-11-22T09:06:10.628Z",
+      "id": 3
+    }
+  ],
+  "books": [
+    {
+      "id": 1,
+      "title": "Clean Code",
+      "author": "Robert C. Martin",
+      "category": "Programming",
+      "description": "A handbook of agile software craftsmanship.",
+      "coverUrl": "",
+      "totalCopies": 5,
+      "availableCopies": 5,
+      "createdAt": "2026-11-01T10:00:00.000Z"
+    },
+    {
+      "id": 2,
+      "title": "The Pragmatic Programmer",
+      "author": "Andrew Hunt, David Thomas",
+      "category": "Programming",
+      "description": "Your journey to mastery in software development.",
+      "coverUrl": "",
+      "totalCopies": 4,
+      "availableCopies": 4,
+      "createdAt": "2026-11-01T10:01:00.000Z"
+    },
+    {
+      "id": 3,
+      "title": "Atomic Habits",
+      "author": "James Clear",
+      "category": "Self Help",
+      "description": "Tiny changes, remarkable results.",
+      "coverUrl": "",
+      "totalCopies": 6,
+      "availableCopies": 6,
+      "createdAt": "2026-11-01T10:02:00.000Z"
+    },
+    {
+      "id": 4,
+      "title": "Wings of Fire",
+      "author": "A. P. J. Abdul Kalam",
+      "category": "Biography",
+      "description": "Autobiography of Dr. A. P. J. Abdul Kalam.",
+      "coverUrl": "",
+      "totalCopies": 3,
+      "availableCopies": 3,
+      "createdAt": "2026-11-01T10:03:00.000Z"
+    },
+    {
+      "id": 5,
+      "title": "The Alchemist",
+      "author": "Paulo Coelho",
+      "category": "Fiction",
+      "description": "A shepherd boy's journey in search of treasure.",
+      "coverUrl": "",
+      "totalCopies": 4,
+      "availableCopies": 4,
+      "createdAt": "2026-11-01T10:04:00.000Z"
+    },
+    {
+      "id": 6,
+      "title": "Sapiens",
+      "author": "Yuval Noah Harari",
+      "category": "History",
+      "description": "A brief history of humankind.",
+      "coverUrl": "",
+      "totalCopies": 3,
+      "availableCopies": 3,
+      "createdAt": "2026-11-01T10:05:00.000Z"
+    },
+    {
+      "id": 7,
+      "title": "Introduction to Algorithms",
+      "author": "Cormen, Leiserson, Rivest, Stein",
+      "category": "Computer Science",
+      "description": "The standard textbook on algorithms.",
+      "coverUrl": "",
+      "totalCopies": 2,
+      "availableCopies": 2,
+      "createdAt": "2026-11-01T10:06:00.000Z"
+    },
+    {
+      "id": 8,
+      "title": "Rich Dad Poor Dad",
+      "author": "Robert T. Kiyosaki",
+      "category": "Finance",
+      "description": "What the rich teach their kids about money.",
+      "coverUrl": "",
+      "totalCopies": 4,
+      "availableCopies": 4,
+      "createdAt": "2026-11-01T10:07:00.000Z"
+    },
+    {
+      "id": 9,
+      "title": "You Can Win",
+      "author": "Shiv Khera",
+      "category": "Self Help",
+      "description": "A step-by-step tool for top achievers.",
+      "coverUrl": "",
+      "totalCopies": 1,
+      "availableCopies": 1,
+      "createdAt": "2026-11-01T10:08:00.000Z"
+    }
+  ],
+  "borrows": []
+}
